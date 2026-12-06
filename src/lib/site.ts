@@ -9,7 +9,19 @@ export const NAV_LINKS = [
   { href: "#faq", label: "FAQ" },
 ];
 
-export const PROJECTS = [
+export type ProjectImage = { src: string; alt: string };
+
+/**
+ * To show screenshots for a project, drop the files in public/projects/<slug>/
+ * and list them in `images`. Projects without images stay as plain rows.
+ */
+export const PROJECTS: {
+  n: string;
+  title: string;
+  text: string;
+  tags: string;
+  images?: ProjectImage[];
+}[] = [
   { n: "01", title: "AutoAce RIS", text: "Multi tenant voice AI recall intelligence for an automotive client.", tags: "Retell AI · Next.js 14 · Supabase" },
   { n: "02", title: "AutoAce Scheduler", text: "Multi dealer appointment scheduling connected to the Reynolds and Reynolds DMS.", tags: "Integrations · Scheduling" },
   { n: "03", title: "Nearby Pets India", text: "WhatsApp orchestration platform.", tags: "WhatsApp · Automation" },
