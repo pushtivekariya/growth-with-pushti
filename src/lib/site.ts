@@ -9,6 +9,8 @@ export const NAV_LINKS = [
   { href: "#faq", label: "FAQ" },
 ];
 
+export type ProjectVideo = { drive: string; label: string; slides: { k: string; t: string }[] };
+
 export type ProjectImage = { src: string; alt: string };
 
 /**
@@ -21,8 +23,20 @@ export const PROJECTS: {
   text: string;
   tags: string;
   images?: ProjectImage[];
+  video?: ProjectVideo;
 }[] = [
-  { n: "01", title: "AutoAce RIS", text: "Multi tenant voice AI recall intelligence for an automotive client.", tags: "Retell AI · Next.js 14 · Supabase" },
+  {
+    n: "01", title: "AutoAce RIS", text: "Multi tenant voice AI recall intelligence for an automotive client.", tags: "Retell AI · Next.js 14 · Supabase",
+    video: {
+      drive: "1PRQhMpbOC1Ad5MaTF8E_PYZS7jIidIQP",
+      label: "AutoAce walkthrough",
+      slides: [
+        { k: "Voice AI", t: "Scheduling platform for Retell voice agents" },
+        { k: "Integrations", t: "One adapter pattern across Ford, Reynolds and Reynolds, Chevrolet, Toyota, Nissan and Honda APIs" },
+        { k: "Dashboard", t: "Next.js and Supabase onboarding dashboard for dealers" },
+      ],
+    },
+  },
   { n: "02", title: "AutoAce Scheduler", text: "Multi dealer appointment scheduling connected to the Reynolds and Reynolds DMS.", tags: "Integrations · Scheduling" },
   {
     n: "03", title: "SLAP Partner", text: "Multi role B2B coupon platform with four role dashboards, Thai and English support.", tags: "Next.js · Convex · TypeScript · Better Auth",
