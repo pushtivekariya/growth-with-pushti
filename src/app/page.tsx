@@ -5,6 +5,9 @@ import ScrollStack from "@/components/ScrollStack";
 import Pillars from "@/components/Pillars";
 import Outcomes from "@/components/Outcomes";
 import Statement from "@/components/Statement";
+import Work from "@/components/Work";
+import Reviews from "@/components/Reviews";
+import Record from "@/components/Record";
 
 export default function Home() {
   return (
@@ -17,6 +20,9 @@ export default function Home() {
         <Pillars />
         <Outcomes />
         <Statement />
+        <Work />
+        <Reviews />
+        <Record />
       </main>
     </>
   );
