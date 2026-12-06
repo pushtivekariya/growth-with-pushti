@@ -2,7 +2,6 @@ const items = [
   { big: "Top Rated", small: "Upwork badge" },
   { big: "100%", small: "Job Success Score" },
   { big: "ID", small: "Verified identity" },
-  { big: "488", small: "Hours billed on Upwork" },
   { big: "5.0", small: "On all 6 completed jobs" },
   { big: "0-4 hrs", small: "Average response time" },
 ];

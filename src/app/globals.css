@@ -132,7 +132,7 @@ html[data-theme="dark"] .chip b { color: var(--acc); }
 
 /* ---------- trust strip ---------- */
 .tstrip { border-block: 1px solid var(--line); background: var(--bg2); }
-.tgrid { display: grid; grid-template-columns: repeat(6, 1fr); }
+.tgrid { display: grid; grid-template-columns: repeat(5, 1fr); }
 .ti { padding: 24px 16px; border-left: 1px solid var(--line); }
 .ti:first-child { border-left: 0; }
 .ti b { display: block; font: 800 clamp(24px, 2.6vw, 36px) / 1 var(--fd); text-transform: uppercase; letter-spacing: -0.01em; }
@@ -278,7 +278,9 @@ html[data-theme="dark"] .step b { color: var(--acc); }
 /* ---------- proof ---------- */
 .proof { padding: 40px 0 110px; }
 .proof h2 { font-size: clamp(36px, 6vw, 84px); text-align: center; margin-bottom: 46px; }
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); }
+.stat b span { display: inline; margin: 0; font: inherit; color: inherit; }
+@media (max-width: 700px) { .stats { grid-template-columns: 1fr; } }
 .stat { padding: 34px 20px; text-align: center; border-top: 3px solid var(--acc); background: var(--bg2); }
 .stat b { display: block; font: 800 clamp(44px, 6vw, 84px) / 1 var(--fd); }
 .stat span { display: block; margin-top: 10px; color: var(--mut); font-size: 15px; }

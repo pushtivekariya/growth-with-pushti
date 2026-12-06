@@ -11,17 +11,6 @@ type Tile = {
 
 const tiles: Tile[] = [
   {
-    label: "AutoAce RIS",
-    style: { left: "2%", top: 0, "--r": "-4deg", "--i": 0, "--dx": "-60px", "--dy": "-80px" } as React.CSSProperties,
-    art: (
-      <svg viewBox="0 0 220 130" aria-hidden="true">
-        <g className="a"><rect x="12" y="50" width="10" height="30" rx="3" /><rect x="30" y="34" width="10" height="62" rx="3" /><rect x="48" y="22" width="10" height="86" rx="3" /><rect x="66" y="40" width="10" height="50" rx="3" /><rect x="84" y="28" width="10" height="74" rx="3" /><rect x="102" y="46" width="10" height="38" rx="3" /></g>
-        <rect className="o" x="130" y="22" width="78" height="86" rx="4" />
-        <rect className="f" x="140" y="34" width="58" height="8" rx="3" /><rect className="f" x="140" y="52" width="42" height="8" rx="3" /><rect className="f" x="140" y="70" width="52" height="8" rx="3" />
-      </svg>
-    ),
-  },
-  {
     label: "AutoAce Scheduler",
     style: { left: "50%", top: 22, "--r": "3deg", "--i": 1, "--dx": "70px", "--dy": "-70px" } as React.CSSProperties,
     art: (
@@ -33,17 +22,8 @@ const tiles: Tile[] = [
     ),
   },
   {
-    label: "Nearby Pets India",
-    style: { left: "8%", top: 205, "--r": "2deg", "--i": 2, "--dx": "-80px", "--dy": "40px" } as React.CSSProperties,
-    art: (
-      <svg viewBox="0 0 220 130" aria-hidden="true">
-        <rect className="f" x="12" y="14" width="120" height="30" rx="14" /><rect className="a" x="88" y="54" width="120" height="30" rx="14" /><rect className="f" x="12" y="94" width="90" height="26" rx="13" />
-      </svg>
-    ),
-  },
-  {
     label: "Pioneer Credit Solution",
-    style: { left: "52%", top: 250, "--r": "-3deg", "--i": 3, "--dx": "80px", "--dy": "60px" } as React.CSSProperties,
+    style: { left: "6%", top: 215, "--r": "-3deg", "--i": 2, "--dx": "80px", "--dy": "60px" } as React.CSSProperties,
     art: (
       <svg viewBox="0 0 220 130" aria-hidden="true">
         <path className="o" d="M12 112H208M12 112V16" />
@@ -54,7 +34,7 @@ const tiles: Tile[] = [
   },
   {
     label: "Lehmann Insurance",
-    style: { left: "4%", top: 410, "--r": "-2deg", "--i": 4, "--dx": "-50px", "--dy": "90px" } as React.CSSProperties,
+    style: { left: "52%", top: 250, "--r": "-2deg", "--i": 3, "--dx": "-50px", "--dy": "90px" } as React.CSSProperties,
     art: (
       <svg viewBox="0 0 220 130" aria-hidden="true">
         <rect className="o" x="12" y="12" width="196" height="106" rx="4" /><rect className="a" x="26" y="26" width="64" height="12" rx="3" />
@@ -64,7 +44,7 @@ const tiles: Tile[] = [
   },
   {
     label: "Noteez",
-    style: { left: "50%", top: 440, "--r": "4deg", "--i": 5, "--dx": "60px", "--dy": "90px" } as React.CSSProperties,
+    style: { left: "14%", top: 420, "--r": "4deg", "--i": 4, "--dx": "60px", "--dy": "90px" } as React.CSSProperties,
     art: (
       <svg viewBox="0 0 220 130" aria-hidden="true">
         <rect className="f" x="14" y="16" width="130" height="8" rx="3" /><rect className="f" x="14" y="34" width="168" height="8" rx="3" /><rect className="f" x="14" y="52" width="110" height="8" rx="3" /><rect className="f" x="14" y="70" width="150" height="8" rx="3" />
