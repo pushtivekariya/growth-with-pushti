@@ -8,6 +8,12 @@ import Statement from "@/components/Statement";
 import Work from "@/components/Work";
 import Reviews from "@/components/Reviews";
 import Record from "@/components/Record";
+import How from "@/components/How";
+import Safe from "@/components/Safe";
+import Proof from "@/components/Proof";
+import Faq from "@/components/Faq";
+import FinalCta from "@/components/FinalCta";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -23,7 +29,13 @@ export default function Home() {
         <Work />
         <Reviews />
         <Record />
+        <How />
+        <Safe />
+        <Proof />
+        <Faq />
+        <FinalCta />
       </main>
+      <Footer />
     </>
   );
 }
