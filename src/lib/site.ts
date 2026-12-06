@@ -24,10 +24,45 @@ export const PROJECTS: {
 }[] = [
   { n: "01", title: "AutoAce RIS", text: "Multi tenant voice AI recall intelligence for an automotive client.", tags: "Retell AI · Next.js 14 · Supabase" },
   { n: "02", title: "AutoAce Scheduler", text: "Multi dealer appointment scheduling connected to the Reynolds and Reynolds DMS.", tags: "Integrations · Scheduling" },
-  { n: "03", title: "Nearby Pets India", text: "WhatsApp orchestration platform.", tags: "WhatsApp · Automation" },
-  { n: "04", title: "Pioneer Credit Solution", text: "Financial services website with SEO and tag management.", tags: "WordPress · Next.js · SEO · GTM" },
-  { n: "05", title: "Lehmann Insurance Agency", text: "Agency website with an animated interface.", tags: "Next.js · Supabase · Framer Motion" },
-  { n: "06", title: "Noteez", text: "Privacy first journaling app.", tags: "Next.js · Local storage" },
+  {
+    n: "03", title: "SLAP Partner", text: "Multi role B2B coupon platform with four role dashboards, Thai and English support.", tags: "Next.js · Convex · TypeScript · Better Auth",
+    images: [
+      { src: "/projects/slap-partner/1.jpg", alt: "SLAP Partner first admin setup screen in dark theme" },
+      { src: "/projects/slap-partner/2.jpg", alt: "SLAP Partner admin form to create vendor, cashier, recruiter and admin accounts" },
+    ],
+  },
+  {
+    n: "04", title: "Best 1 Cover House", text: "MERN eCommerce store with admin and user panels and role based access.", tags: "MongoDB · Express · React · Node.js",
+    images: [
+      { src: "/projects/best-1-cover-house/1.jpg", alt: "Best 1 Cover House storefront home page with phone case carousel" },
+      { src: "/projects/best-1-cover-house/2.jpg", alt: "Best 1 Cover House product detail page for a phone case" },
+      { src: "/projects/best-1-cover-house/3.jpg", alt: "Best 1 Cover House admin dashboard with sales cards and monthly sales chart" },
+    ],
+  },
+  { n: "05", title: "Nearby Pets India", text: "WhatsApp orchestration platform.", tags: "WhatsApp · Automation" },
+  { n: "06", title: "Pioneer Credit Solution", text: "Financial services website with SEO and tag management.", tags: "WordPress · Next.js · SEO · GTM" },
+  {
+    n: "07", title: "Lehmann Insurance Agency", text: "SEO optimized agency website with an animated interface.", tags: "Next.js · Tailwind · Supabase · Framer Motion",
+    images: [
+      { src: "/projects/lehmann-insurance/1.jpg", alt: "Lehmann Insurance Agency home page hero with trust cards" },
+      { src: "/projects/lehmann-insurance/2.jpg", alt: "Why choose us section with four benefit cards" },
+      { src: "/projects/lehmann-insurance/3.jpg", alt: "Policies page listing auto and boat insurance" },
+    ],
+  },
+  {
+    n: "08", title: "Noteez", text: "Privacy first journaling app with four writing modes. Data stays in the browser.", tags: "Next.js · Local storage",
+    images: [
+      { src: "/projects/noteez/1.jpg", alt: "Noteez landing page hero with a phone mockup in dark theme" },
+      { src: "/projects/noteez/2.jpg", alt: "Noteez four writing modes: notes, worries, ideas and gratitude" },
+      { src: "/projects/noteez/3.jpg", alt: "Noteez closing call to action section" },
+    ],
+  },
+  {
+    n: "09", title: "PostGen AI", text: "Social media post generator powered by Google Gemini.", tags: "React · Tailwind · Google Gemini",
+    images: [
+      { src: "/projects/postgen-ai/1.jpg", alt: "PostGen AI form with platform, tone and variation options" },
+    ],
+  },
 ];
 
 export const REVIEWS = [

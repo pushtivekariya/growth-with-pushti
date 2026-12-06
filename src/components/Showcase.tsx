@@ -64,7 +64,7 @@ export default function Showcase({ title, images }: { title: string; images: Pro
       <div className="show-stage">
         {images.map((im, k) => (
           <div className={`slide${k === idx ? " on" : ""}`} key={im.src} aria-hidden={k !== idx}>
-            <Image src={im.src} alt={im.alt} fill sizes="(max-width: 1000px) 100vw, 640px" priority={k === 0} />
+            <Image src={im.src} alt={im.alt} fill sizes="(max-width: 1000px) 100vw, 720px" priority={k === 0} />
           </div>
         ))}
       </div>
