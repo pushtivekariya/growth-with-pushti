@@ -54,7 +54,15 @@ export const PROJECTS: {
     ],
   },
   { n: "05", title: "Nearby Pets India", text: "WhatsApp orchestration platform.", tags: "WhatsApp · Automation" },
-  { n: "06", title: "Pioneer Credit Solution", text: "Financial services website with SEO and tag management.", tags: "WordPress · Next.js · SEO · GTM" },
+  {
+    n: "06", title: "Pioneer Credit Solution", text: "Financial services website with SEO and tag management.", tags: "WordPress · Next.js · SEO · GTM",
+    images: [
+      { src: "/projects/pioneer-credit/1.jpg", alt: "Pioneer Credit Solution services section with credit repair, score boosting and business loan cards" },
+      { src: "/projects/pioneer-credit/2.jpg", alt: "Why choose us section with experience stats and trust points" },
+      { src: "/projects/pioneer-credit/3.jpg", alt: "Credit score check section with four feature cards" },
+      { src: "/projects/pioneer-credit/4.jpg", alt: "Mobile app install call to action section" },
+    ],
+  },
   {
     n: "07", title: "Lehmann Insurance Agency", text: "SEO optimized agency website with an animated interface.", tags: "Next.js · Tailwind · Supabase · Framer Motion",
     images: [
